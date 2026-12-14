@@ -64,9 +64,14 @@ ninja.data = [{
         },
       },{id: "projects-sbi",
           title: 'sbi',
-          description: "Python toolkit for simulation-based inference. NumFOCUS-affiliated, 80+ contributors. I&#39;m one of the lead maintainers.",
+          description: "Python toolkit for simulation-based inference. NumFOCUS-affiliated, 80+ contributors. I&#39;m the lead maintainer.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/sbi/";
+            },},{id: "projects-setu",
+          title: 'setu',
+          description: "A bridge from simulation-based inference to PyMC and NumPyro, built in JAX. Early release (v0.1), with Seth Axen.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/setu/";
             },},{id: "talks-simulation-based-inference-for-computational-neuroscience",
           title: 'Simulation-Based Inference for Computational Neuroscience',
           description: "",
