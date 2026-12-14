@@ -3,22 +3,19 @@
 
 @string{aps = {American Physical Society,}}
 
-@misc{boelts2026mixed,
-  abbr = {arXiv},
+@article{boelts2026mixed,
+  abbr = {TMLR},
   selected = {true},
   preview = {mixed-npe-2026.png},
   title = {Mixed neural posterior estimation for simulators with discrete and continuous parameters},
   author = {Boelts*, Jan and Schr{\"o}der*, Cornelius and Beck*, Jonas and Macke, Jakob H. and Deistler, Michael and Gedon, Daniel},
+  journal = {Transactions on Machine Learning Research},
   year = {2026},
-  month = may,
-  eprint = {2605.13551},
-  archiveprefix = {arXiv},
-  primaryclass = {cs.LG},
-  doi = {10.48550/arXiv.2605.13551},
+  month = sep,
   arxiv = {2605.13551},
   pdf = {mixed-npe-2026.pdf},
-  html = {https://arxiv.org/abs/2605.13551},
-  code = {https://github.com/sbi-dev/sbi},
+  html = {https://openreview.net/forum?id=fOZZeRfdrC},
+  code = {https://github.com/mackelab/mnpe-paper},
   note = {* equal contribution},
   abstract = {Neural Posterior Estimation (NPE) enables rapid parameter inference for complex simulators with intractable likelihoods. NPE trains an inference network to estimate a probability density over parameters given data, typically assumed to be continuous. However, many scientific models involve parameter spaces that are mixed, that is, they contain both discrete and continuous dimensions. We address this limitation by extending NPE to mixed parameter spaces through an inference network that jointly handles discrete and continuous parameters. The inference network factorizes the joint posterior into discrete and continuous components, combining an autoregressive classifier for the discrete parameters with a generative model for the continuous parameters, trained jointly under a single simulation-based objective. In addition, we propose a diagnostic tool to assess the calibration of the mixed posterior approximation. Across tractable toy examples and real-world scientific simulators, our joint inference approach yields accurate and calibrated posteriors. The inference framework is available in the sbi Python package.}
 }

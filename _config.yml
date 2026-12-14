@@ -8,14 +8,15 @@ last_name: Teusen (né Bölts)
 contact_note: >
   The fastest way to reach me is by email.
 description: >
-  Personal website of Jan Teusen (né Boelts). Senior AI Researcher at TransferLab,
-  appliedAI Institute. Lead developer of the sbi Python package. I work on
-  simulation-based inference and probabilistic machine learning, and I care about
-  making advanced ML methods accessible through open-source tools and education.
+  Personal website of Jan Teusen (né Boelts). Senior AI Researcher at the appliedAI
+  Institute for Europe and lead maintainer of the sbi Python package. I work on
+  taking AI research into practice, with a focus on uncertainty and evaluation,
+  mostly through simulation-based inference, probabilistic machine learning, and
+  open-source software.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: simulation-based inference, sbi, machine learning, probabilistic ML, Bayesian inference, neuroscience, TransferLab
+keywords: simulation-based inference, sbi, machine learning, probabilistic ML, Bayesian inference, uncertainty quantification, evaluation, neuroscience
 lang: en
 icon: 🧪 # emoji favicon; replace with image filename in /assets/img/ to use a custom icon
 
@@ -407,7 +408,7 @@ enable_math: true # enables math typesetting (uses MathJax)
 enable_tooltips: false # enables automatic tooltip links generated for each section titles on pages and posts
 enable_darkmode: true # enables switching between light/dark modes
 enable_navbar_social: false # enables displaying social links in the navbar on the about page
-enable_project_categories: false # categorization disabled — only a couple of projects, flat list reads cleaner
+enable_project_categories: false # categorization disabled; only a couple of projects, flat list reads cleaner
 enable_medium_zoom: true # enables image zoom feature (as on medium.com)
 enable_progressbar: true # enables a horizontal progress bar linked to the vertical scroll position
 enable_video_embedding: false # enables video embedding for bibtex entries. If false, the button opens the video link in a new window.
