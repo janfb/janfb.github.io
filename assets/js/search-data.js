@@ -87,6 +87,16 @@ ninja.data = [{
           description: "",
           section: "Talks",handler: () => {
               window.location.href = "/talks/2025-08-pyro-meets-sbi/";
+            },},{id: "talks-setu-bridging-simulators-to-probabilistic-programming-in-jax",
+          title: 'setu: Bridging Simulators to Probabilistic Programming in JAX',
+          description: "",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2026-07-setu-euroscipy/";
+            },},{id: "talks-sbibm-2-0-a-simulation-based-inference-benchmark-across-scientific-domains",
+          title: 'SBIBM 2.0: A Simulation-Based Inference Benchmark Across Scientific Domains',
+          description: "",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2026-12-sbibm-aidar/";
             },},{id: "teachings-simulation-based-inference-training",
           title: 'Simulation-Based Inference Training',
           description: "Hands-on training in simulation-based inference for applications in neuroscience, astrophysics, and biology. Developed in collaboration with the University of Tübingen and the TransferLab at the appliedAI Institute for Europe.",
@@ -116,7 +126,7 @@ ninja.data = [{
         title: 'LinkedIn',
         section: 'Socials',
         handler: () => {
-          window.open("https://www.linkedin.com/in/jan-teusen-né-bölts-202172233", "_blank");
+          window.open("https://www.linkedin.com/in/jan-teusen-boelts", "_blank");
         },
       },{
         id: 'social-x',
